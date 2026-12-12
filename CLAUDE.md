@@ -546,3 +546,20 @@ Descriptions are **2-3 short sentences max**. Current targets:
 - Commit messages: short subject + 3-5 bullet points in the body. Include Co-Authored-By when Claude wrote the change.
 - Push from Bash, not PowerShell. PowerShell heredocs choke on `$` and break the commit message.
 - GitHub Pages auto-deploys from `main`. Live at https://mmesonero.github.io.
+
+---
+
+## Memoria (repo central)
+
+Las memorias completas **no** viven aquí: están en la bóveda `C:\Proyectos-Github\janus`,
+concretamente en `60-proyectos/ai-news/`. El índice de todas es `INDICE.md`, en su raíz; las reglas
+de cómo se escribe, `AGENTS.md`. Aquí solo los punteros a lo que importa de este proyecto.
+Si aprendes algo reutilizable, escríbelo allí como `60-proyectos/ai-news/<slug>.md` con su frontmatter,
+ejecuta `python tools/reindex.py` y commitea las dos cosas juntas.
+
+### Memorias del sitio
+- El motor de ai-news escribe **solo** `data.js` + `n/`; el `index.html` es de este repo y no se
+  sobrescribe (se rompió el diseño dos veces por hacerlo).
+
+Notas: `ai-news-web-split` · `ai-news-engine-docker-fix` · `ai-news-distribution-channels` ·
+`ai-news-benchmark-jon-hernandez` · `entity-tagging-from-structured-fields` · `portfolio-app`
