@@ -340,7 +340,7 @@ Demo videos (`assets/<project>-demo.mp4`, 1440×900, no audio, with `assets/<pro
 
 Video slide rules: the mute button only renders when the slide has `audio: true` (demo videos are silent); the progress bar sits flush on the bottom edge of the slide, below the dots; videos are 1440×900 (1.6, the slide shape) so they fill the slide with no bands or cropping; while a video slide is active the card link button collapses to its icon (`.inline-carousel.on-video`). Video text must stay readable at card size (~330px wide on mobile): nothing meaningful under 30px in the 1920px source.
 
-Current: Claude Token Tracker (`ctt-demo.mp4`), Gmail Auto-Labeler (`gmail-demo.mp4`), Apple Health Logger (`health-demo.mp4`), AI News (`ai-news-demo.mp4`), CleanFeed (`cf-demo.mp4`).
+Current: Claude Token Tracker (`ctt-demo.mp4`), Gmail Auto-Labeler (`gmail-demo.mp4`), Apple Health Logger (`health-demo.mp4`), AI News (`ai-news-demo.mp4`), CleanFeed (`cf-demo.mp4`), Monitor Renfe (`renfe-demo.mp4`).
 
 ### Add a "What I'm working on" entry
 
@@ -413,7 +413,7 @@ Card has **Open button** (top-right corner, `liveUrl: "ai-news/"`) — links to 
 | 1 | `agent-1.png` | plain image |
 | 2 | `agent-2.mp4` | video (poster: `agent-2-poster.png`) — click to pause/play; overlay shows dark bg + play circle when paused |
 
-### Projects (2 projects)
+### Projects (5 projects, order: AIO Sync → CleanFeed → Apple Health Logger → Claude Token Tracker → Monitor Renfe)
 
 #### CleanFeed — 6 slides
 
@@ -433,6 +433,17 @@ Card has **Open button** (top-right corner, `liveUrl: "ai-news/"`) — links to 
 | 1 | `ctt-hero-demo.html` | full iframe (no overlay — demo has its own Claude UI mimic with ghost messages + real widget bar at bottom) |
 | 2 | `ctt-widget-demo.html` | overlay-iframe — "Below every claude.ai *chat box.*" |
 | 3 | `ctt-dashboard-demo.html` | **split** — "Extension. One click *to track the usage.*" |
+
+#### Monitor Renfe — 4 slides
+
+| # | Slide | Mode |
+|---|---|---|
+| 1 | `renfe-1.png` | plain image — cover: logo + "Monitor Renfe / Catch the next seat" over the dimmed UI |
+| 2 | `renfe-demo.mp4` | video (poster: `renfe-demo-poster.jpg`) |
+| 3 | `renfe-2.png` | plain image — "Set the route and the day" (Mini App form) |
+| 4 | `renfe-4.png` | plain image — "A seat opens, Telegram pings" (bot chat) |
+
+No GitHub button: the bot repo is private. The bot only alerts: no buying, no prices, no links in the alert. The route, date and timetable shown (Zaragoza to Barcelona, 19/03/2027, five trains) are invented sample data, not real Renfe departures; never use real alerts. The Mini App has no train picker for that route, so none is shown.
 
 ### In Progress (3 cards, 3-col grid — one full row at desktop)
 
@@ -520,6 +531,11 @@ Descriptions are **2-3 short sentences max**. Current targets:
 - `claude-logo.svg` — Claude spark (orange, `#d97757`)
 - Card source: `ctt-hero-card.html`
 - Modal slides: `ctt-hero-demo.html`, `ctt-widget-demo.html`, `ctt-dashboard-demo.html`
+
+### Monitor Renfe
+- `renfe-1.png`, `renfe-2.png`, `renfe-4.png` — slides 1440×900, titles in Outfit (there is no `renfe-3.png`). The form is the real `monitor-renfe-app` page; the chat is a recreation with the bot's own message texts. Invented data
+- `renfe-logo.png` — project logo, 256×256, transparent corners
+- `renfe-demo.mp4` / `renfe-demo-poster.jpg` — demo video
 
 ### AI News
 - `ai-news-hero.png` — hero image 1440×900 ("AI Briefing / No Spam")

@@ -94,6 +94,25 @@ const PROJECTS = [
     ],
   },
   {
+    name: "Monitor Renfe",
+    category: "Projects",
+    tagline: "Telegram alerts when a sold-out train has a seat again.",
+    inline: true,
+    tags: ["Telegram Bot", "Python", "Playwright"],
+    description:
+      "A sold-out train gets a seat back, and whoever happens to be looking takes it. Monitor Renfe does the looking: a headless browser checks the route about every 30 seconds, and when a full train has a seat again I get a Telegram message with the date and the times. Alerts are set from a Telegram Mini App with all 1,363 Renfe stations, and buying the ticket is still up to me.",
+    status: "complete",
+    accent: "folio",
+    cardImage: "assets/renfe-1.png",
+    logo: "assets/renfe-logo.png",
+    slides: [
+      { src: "assets/renfe-1.png" },
+      { src: "assets/renfe-demo.mp4", poster: "assets/renfe-demo-poster.jpg" },
+      { src: "assets/renfe-2.png" },
+      { src: "assets/renfe-4.png" },
+    ],
+  },
+  {
     name: "AI News",
     category: "AI Projects",
     tagline: "Daily AI news briefing — deduplicated by meaning, AI-classified and published twice a day.",
